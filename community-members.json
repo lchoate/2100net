@@ -1,0 +1,231 @@
+[
+  {
+    "name": "Roland",
+    "callsign": "N7UKY",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 1
+  },
+  {
+    "name": "Paulette",
+    "callsign": "N7NNL",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 2
+  },
+  {
+    "name": "Dwayne",
+    "callsign": "AE7DH",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 3
+  },
+  {
+    "name": "Roger",
+    "callsign": "AB7WP",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 4
+  },
+  {
+    "name": "Larry",
+    "callsign": "K7LDR",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 5
+  },
+  {
+    "name": "Lydiann",
+    "callsign": "W7LYD",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 6
+  },
+  {
+    "name": "Nelson",
+    "callsign": "N7WHZ",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 8
+  },
+  {
+    "name": "Linda",
+    "callsign": "NI7Y",
+    "member_since": 2025,
+    "photo": "assets/members/ni7y.jpg",
+    "photo_source": "https://www.qrz.com/db/NI7Y",
+    "station_id": 9
+  },
+  {
+    "name": "Hal",
+    "callsign": "KG5LVG",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 10
+  },
+  {
+    "name": "Paul",
+    "callsign": "KJ7RFY",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 11
+  },
+  {
+    "name": "Larry #3",
+    "callsign": "K7LRC",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 12
+  },
+  {
+    "name": "Walt",
+    "callsign": "KJ7WES",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 14
+  },
+  {
+    "name": "Bob",
+    "callsign": "AB7RR",
+    "member_since": 2025,
+    "photo": "assets/members/ab7rr.jpg",
+    "photo_source": "https://www.qrz.com/db/AB7RR",
+    "station_id": 15
+  },
+  {
+    "name": "Dave",
+    "callsign": "WA7DGY",
+    "member_since": 2025,
+    "photo": "assets/members/wa7dgy.jpg",
+    "photo_source": "https://www.qrz.com/db/WA7DGY",
+    "station_id": 16
+  },
+  {
+    "name": "Darrell",
+    "callsign": "KJ7VXK",
+    "member_since": 2025,
+    "photo": "assets/members/kj7vxk.jpg",
+    "photo_source": "https://www.qrz.com/db/KJ7VXK",
+    "station_id": 20
+  },
+  {
+    "name": "Wayne",
+    "callsign": "K7AWW",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 25
+  },
+  {
+    "name": "Chucky",
+    "callsign": "KK7KQY",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 26
+  },
+  {
+    "name": "Chote",
+    "callsign": "N1CI",
+    "member_since": 2025,
+    "photo": "assets/members/n1ci.jpg",
+    "photo_source": "https://www.qrz.com/db/N1CI",
+    "station_id": 31
+  },
+  {
+    "name": "Mike",
+    "callsign": "KK7PUG",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 35
+  },
+  {
+    "name": "Garrett",
+    "callsign": "WA7GE",
+    "member_since": 2025,
+    "photo": "assets/members/wa7ge.jpg",
+    "photo_source": "https://www.qrz.com/db/WA7GE",
+    "station_id": 39
+  },
+  {
+    "name": "Bill",
+    "callsign": "N7PHS",
+    "member_since": 2025,
+    "photo": "assets/members/n7phs.jpg",
+    "photo_source": "https://www.qrz.com/db/N7PHS",
+    "station_id": 44
+  },
+  {
+    "name": "Spencer",
+    "callsign": "KM7EUL",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 45
+  },
+  {
+    "name": "Lucas",
+    "callsign": "K7ETV",
+    "member_since": 2025,
+    "photo": "assets/members/k7etv.jpg",
+    "station_id": 47,
+    "photo_source": "https://www.qrz.com/db/K7ETV"
+  },
+  {
+    "name": "Benjamin",
+    "callsign": "KM7CDC",
+    "member_since": 2025,
+    "photo": "assets/members/km7cdc.jpg",
+    "photo_source": "https://www.qrz.com/db/KM7CDC",
+    "station_id": 50
+  },
+  {
+    "name": "Susan",
+    "callsign": "AI7SE",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 59
+  },
+  {
+    "name": "Joe",
+    "callsign": "AE7JG",
+    "member_since": 2025,
+    "photo": "assets/members/ae7jg.jpg",
+    "photo_source": "https://www.qrz.com/db/AE7JG",
+    "station_id": 60
+  },
+  {
+    "name": "Charles",
+    "callsign": "K7DSY",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 62
+  },
+  {
+    "name": "Alex",
+    "callsign": "KM4ABV",
+    "member_since": 2025,
+    "photo": "assets/members/km4abv.jpg",
+    "photo_source": "https://www.qrz.com/db/KM4ABV",
+    "station_id": 70
+  },
+  {
+    "name": "Joie",
+    "callsign": "KM7EYI",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 74
+  },
+  {
+    "name": "Kenny",
+    "callsign": "KM7FJM",
+    "member_since": 2025,
+    "photo": "assets/members/km7fjm.jpg",
+    "photo_source": "https://www.qrz.com/db/KM7FJM",
+    "station_id": 80
+  },
+  {
+    "name": "Kevin",
+    "callsign": "AI7GA",
+    "member_since": 2025,
+    "photo": null,
+    "station_id": 82
+  }
+]
